@@ -20,7 +20,7 @@
       hyprlang.follows = "hyprlang";
     };
 
-    hyprgraphics.url = "github:hyprwm/hyprgraphics/v0.6.0";
+    hyprgraphics.url = "github:hyprwm/hyprgraphics/v0.7.0";
     hyprgraphics.inputs = {
       nixpkgs.follows = "nixpkgs";
       systems.follows = "systems";
@@ -173,7 +173,7 @@
       hyprwayland-scanner.follows = "hyprwayland-scanner";
     };
 
-    hyprtoolkit.url = "github:hyprwm/hyprtoolkit/v0.6.0";
+    hyprtoolkit.url = "github:hyprwm/hyprtoolkit/v0.7.0";
     hyprtoolkit.inputs = {
       nixpkgs.follows = "nixpkgs";
       systems.follows = "systems";
