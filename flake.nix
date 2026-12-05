@@ -20,7 +20,7 @@
       hyprlang.follows = "hyprlang";
     };
 
-    hyprgraphics.url = "github:hyprwm/hyprgraphics/v0.7.0";
+    hyprgraphics.url = "github:hyprwm/hyprgraphics/v0.8.0";
     hyprgraphics.inputs = {
       nixpkgs.follows = "nixpkgs";
       systems.follows = "systems";
