@@ -173,7 +173,7 @@
       hyprwayland-scanner.follows = "hyprwayland-scanner";
     };
 
-    hyprtoolkit.url = "github:hyprwm/hyprtoolkit/v0.7.0";
+    hyprtoolkit.url = "github:hyprwm/hyprtoolkit/v0.8.0";
     hyprtoolkit.inputs = {
       nixpkgs.follows = "nixpkgs";
       systems.follows = "systems";
