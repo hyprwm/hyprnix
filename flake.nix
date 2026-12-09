@@ -99,7 +99,7 @@
       hyprwire.follows = "hyprwire";
     };
 
-    hyprlock.url = "github:hyprwm/hyprlock/v0.9.7";
+    hyprlock.url = "github:hyprwm/hyprlock/v0.9.8";
     hyprlock.inputs = {
       nixpkgs.follows = "nixpkgs";
       systems.follows = "systems";
