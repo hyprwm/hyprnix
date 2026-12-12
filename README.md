@@ -13,7 +13,7 @@ nix flake show github:hyprwm/hyprnix
 ## Installing
 
 > [!IMPORTANT]
-> Make sure to set up [Cachix](https://wiki.hypr.land/Nix/Cachix/) before
+> Make sure to set up [Cachix](https://wiki.hypr.land/nix/cachix/) before
 > installing.
 
 > [!NOTE]
@@ -24,12 +24,12 @@ nix flake show github:hyprwm/hyprnix
 ### NixOS
 
 Follow the guide over at
-[Hyprland on NixOS](https://wiki.hypr.land/Nix/Hyprland-on-NixOS/).
+[Hyprland on NixOS](https://wiki.hypr.land/nix/installing-hyprland-on-nixos/).
 
 ### Non-NixOS (other distros)
 
 Follow the guide over at
-[Hyprland on Other Distros](https://wiki.hypr.land/Nix/Hyprland-on-other-distros/).
+[Hyprland on Other Distros](https://wiki.hypr.land/nix/hyprland-on-any-distro-using-nix/).
 
 ## Maintenance
 
