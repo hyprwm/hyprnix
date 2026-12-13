@@ -16,17 +16,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1793556429,
-        "narHash": "sha256-/ccpiTctvwVY8msdVa3Ssj/iKV2LiY2+s72o0bUKFw4=",
+        "lastModified": 1794326304,
+        "narHash": "sha256-5iOLtTWbLZuSpuxrwRkYm+CUZ6YrG8+/uffgT1luqgU=",
         "owner": "hyprwm",
         "repo": "aquamarine",
-        "rev": "b77d67648336223a6c8fb88844ae316e7b72b574",
+        "rev": "a43be73731601deb649a2dc94bef5a60100d132e",
         "type": "github"
       },
       "original": {
         "owner": "hyprwm",
-        "ref": "v0.16.0",
         "repo": "aquamarine",
+        "rev": "a43be73731601deb649a2dc94bef5a60100d132e",
         "type": "github"
       }
     },

@@ -5,7 +5,8 @@
     nixpkgs.follows = "hyprland/nixpkgs";
     systems.follows = "hyprland/systems";
 
-    aquamarine.url = "github:hyprwm/aquamarine/v0.16.0";
+    # FIXME: pin once aquamarine > v0.16.0 releases (needs propagated wayland)
+    aquamarine.url = "github:hyprwm/aquamarine/a43be73731601deb649a2dc94bef5a60100d132e";
     aquamarine.inputs = {
       nixpkgs.follows = "nixpkgs";
       systems.follows = "systems";
