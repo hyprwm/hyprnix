@@ -538,6 +538,42 @@
         "type": "github"
       }
     },
+    "hyprscreenshot": {
+      "inputs": {
+        "aquamarine": [
+          "aquamarine"
+        ],
+        "hyprgraphics": [
+          "hyprgraphics"
+        ],
+        "hyprtoolkit": [
+          "hyprtoolkit"
+        ],
+        "hyprutils": [
+          "hyprutils"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "systems": [
+          "systems"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796579616,
+        "narHash": "sha256-EuAXaDaZKIhgbDkSTRe5HjBANTQlgZPzIkAJ7zqvdDE=",
+        "owner": "hyprwm",
+        "repo": "hyprscreenshot",
+        "rev": "eb9d03e997cdec3547cd3c44841855a2322c6ac2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hyprwm",
+        "ref": "v0.1.0",
+        "repo": "hyprscreenshot",
+        "type": "github"
+      }
+    },
     "hyprshutdown": {
       "inputs": {
         "aquamarine": [
@@ -779,6 +815,7 @@
         "hyprpicker": "hyprpicker",
         "hyprpolkitagent": "hyprpolkitagent",
         "hyprpwcenter": "hyprpwcenter",
+        "hyprscreenshot": "hyprscreenshot",
         "hyprshutdown": "hyprshutdown",
         "hyprsunset": "hyprsunset",
         "hyprtoolkit": "hyprtoolkit",

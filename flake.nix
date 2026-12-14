@@ -153,6 +153,16 @@
       hyprutils.follows = "hyprutils";
     };
 
+    hyprscreenshot.url = "github:hyprwm/hyprscreenshot/v0.1.0";
+    hyprscreenshot.inputs = {
+      nixpkgs.follows = "nixpkgs";
+      systems.follows = "systems";
+      aquamarine.follows = "aquamarine";
+      hyprgraphics.follows = "hyprgraphics";
+      hyprtoolkit.follows = "hyprtoolkit";
+      hyprutils.follows = "hyprutils";
+    };
+
     hyprshutdown.url = "github:hyprwm/hyprshutdown/v0.1.2";
     hyprshutdown.inputs = {
       nixpkgs.follows = "nixpkgs";
@@ -265,6 +275,7 @@
             hyprpicker
             hyprpolkitagent
             hyprpwcenter
+            hyprscreenshot
             hyprshutdown
             hyprsunset
             hyprtoolkit
@@ -294,6 +305,7 @@
           inputs.hyprpicker.overlays.default
           inputs.hyprpolkitagent.overlays.default
           inputs.hyprpwcenter.overlays.default
+          inputs.hyprscreenshot.overlays.default
           inputs.hyprshutdown.overlays.default
           inputs.hyprsunset.overlays.default
 
