@@ -87,7 +87,7 @@
       hyprutils.follows = "hyprutils";
     };
 
-    hyprlauncher.url = "github:hyprwm/hyprlauncher/v0.1.7";
+    hyprlauncher.url = "github:hyprwm/hyprlauncher/v0.1.8";
     hyprlauncher.inputs = {
       nixpkgs.follows = "nixpkgs";
       systems.follows = "systems";
